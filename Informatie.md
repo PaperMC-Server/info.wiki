@@ -1,4 +1,4 @@
-:roll_of_paper: Wij zijn **PAPERMC** :roll_of_paper:
+🧻 Wij zijn **PAPERMC** 🧻
 
 (📝) **OVER ONS**
 Wij zijn **PaperMC** wij zijn in november 2019 begonnen met het oprichten van ons eigen **MineCraft Netwerk** wij zijn voorzien van goede aardige staff
@@ -19,9 +19,7 @@ game leuker met 50 man dan met 20?
 - PvP (Komt eraan)
 
 (❓) **MEER INFO**
-IP: *play.papermc.nl* \n
 SITE: http://www.papernetwork.nl \n
-DISCORD: https://discord.gg/eFbetX5 \n
 
 ▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃
 
