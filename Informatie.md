@@ -19,9 +19,9 @@ game leuker met 50 man dan met 20?
 - PvP (Komt eraan)
 
 (❓) **MEER INFO**
-IP: *play.papermc.nl*
-SITE: http://www.papernetwork.nl
-DISCORD: https://discord.gg/eFbetX5
+IP: *play.papermc.nl* \n
+SITE: http://www.papernetwork.nl \n
+DISCORD: https://discord.gg/eFbetX5 \n
 
 ▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃
 
