@@ -18,8 +18,7 @@ game leuker met 50 man dan met 20?
 - SkyBlock (Komt eraan)
 - PvP (Komt eraan)
 
-(❓) **MEER INFO**
-SITE: http://www.papernetwork.nl \n
+(❓) http://www.papernetwork.nl \n
 
 ▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃
 
